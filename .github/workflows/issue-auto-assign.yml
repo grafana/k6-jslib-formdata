@@ -8,4 +8,4 @@ permissions:
 
 jobs:
   assign-maintainer:
-    uses: grafana/k6/.github/workflows/issue-auto-assign.yml@8d06114777191d21ef885d05c5f8aa9e1ed838ae # master
+    uses: grafana/k6/.github/workflows/issue-auto-assign.yml@fd27353d6ae577dcecb2168ee8756daff04316d8 # master
